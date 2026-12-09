@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Otter panel
+GenericName=Tailnet and session view
+Comment=Every Otter node on this tailnet, read-only
+Exec=otter-panel-gui
+Terminal=false
+Categories=System;Monitor;
+Icon=utilities-system-monitor
+StartupNotify=true

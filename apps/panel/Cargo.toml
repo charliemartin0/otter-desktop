@@ -1,0 +1,24 @@
+# The window for the read-only panel: every Otter node on the tailnet, what it
+# says about itself, and the fleet's session count. Nothing that can change a
+# node. Read-only is a decision, not a missing feature.
+#
+# The rune line is rune-pin.toml, copied verbatim. The patch block lives in
+# the workspace Cargo.toml, because Cargo rejects it in a member. Do not
+# retype either, and do not add a second revision.
+
+[package]
+name = "otter-panel-gui"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "Otter panel: the read-only tailnet and session view"
+publish = false
+
+[[bin]]
+name = "otter-panel-gui"
+path = "src/main.rs"
+
+[dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "2187e016578420bcee6db41774311ba6d845c461" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

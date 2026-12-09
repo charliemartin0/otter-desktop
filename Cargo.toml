@@ -1,0 +1,22 @@
+# Workspace for Otter's Rune applications. The window is apps/panel.
+# Welcome and the installer window join this workspace later; they are not
+# crates in the distro.
+#
+# [patch.crates-io] is rune-pin.toml, copied verbatim. Cargo allows that table
+# only in the workspace root. Do not retype it, and do not add a second
+# revision: scripts/check-rune-pin.sh fails the tree when they disagree.
+
+[workspace]
+resolver = "2"
+members = ["apps/panel"]
+
+[patch.crates-io]
+winit = { git = "https://github.com/anomalyco/rune", rev = "2187e016578420bcee6db41774311ba6d845c461" }
+sctk-adwaita = { git = "https://github.com/anomalyco/rune", rev = "2187e016578420bcee6db41774311ba6d845c461" }
+parley_engine = { git = "https://github.com/anomalyco/rune", rev = "2187e016578420bcee6db41774311ba6d845c461" }
+wgpu-hal = { git = "https://github.com/anomalyco/rune", rev = "2187e016578420bcee6db41774311ba6d845c461" }
+naga = { git = "https://github.com/anomalyco/rune", rev = "2187e016578420bcee6db41774311ba6d845c461" }
+accesskit_windows = { git = "https://github.com/anomalyco/rune", rev = "2187e016578420bcee6db41774311ba6d845c461" }
+accesskit_macos = { git = "https://github.com/anomalyco/rune", rev = "2187e016578420bcee6db41774311ba6d845c461" }
+accesskit_atspi_common = { git = "https://github.com/anomalyco/rune", rev = "2187e016578420bcee6db41774311ba6d845c461" }
+accesskit_unix = { git = "https://github.com/anomalyco/rune", rev = "2187e016578420bcee6db41774311ba6d845c461" }

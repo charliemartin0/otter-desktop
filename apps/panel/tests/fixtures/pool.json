@@ -1,0 +1,271 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-09T08:29:16Z",
+  "collector": {
+    "hostname": "otter-client",
+    "version": "0.1.0",
+    "interval_seconds": 15,
+    "socket": "/run/otter/panel.sock",
+    "read_only": true
+  },
+  "tailnet": {
+    "state": "running",
+    "reason": null,
+    "node": "otter-1",
+    "ip": "100.64.0.1",
+    "tailnet": "tailnet-abc.ts.net",
+    "dns_name": "otter-1.tailnet-abc.ts.net"
+  },
+  "sessions": {
+    "configured": true,
+    "source": "capy-api",
+    "scope": "fleet",
+    "project": "proj_01M9DEMO",
+    "as_of": "2026-12-09T08:29:16Z",
+    "stale": false,
+    "error": null,
+    "threads": 5,
+    "working": 1,
+    "waiting": 1,
+    "idle": 2,
+    "failed": 1,
+    "approvals_waiting": 1,
+    "needs_you": 2,
+    "truncated": false,
+    "age_seconds": 0
+  },
+  "unavailable": {},
+  "counts": {
+    "nodes": 4,
+    "online": 3,
+    "reachable": 4,
+    "stale": 0,
+    "sessions_known": 0,
+    "sessions_total": 5
+  },
+  "nodes": [
+    {
+      "key": "otter-1",
+      "name": "otter-1",
+      "fqdn": "otter-1.tailnet-abc.ts.net",
+      "ip": "100.64.0.1",
+      "self": true,
+      "online": true,
+      "reachable": true,
+      "fetched_at": "2026-12-09T08:29:16Z",
+      "last_seen": "2026-12-09T08:29:16Z",
+      "error": null,
+      "report": {
+        "schema": 1,
+        "role": "server",
+        "hostname": "otter-1",
+        "os": {
+          "pretty": "Otter 0.1.0",
+          "build": "0.1.0-4"
+        },
+        "tailscale": {
+          "state": "running",
+          "reason": null,
+          "node": "otter-1",
+          "ip": "100.64.0.1",
+          "tailnet": "tailnet-abc.ts.net",
+          "dns_name": "otter-1.tailnet-abc.ts.net"
+        },
+        "kit": {
+          "present": true,
+          "image": "otter-holt:local",
+          "version": "0.1.0-5",
+          "services": {
+            "holt": "active"
+          }
+        },
+        "power": {
+          "driver": "power-profiles-daemon",
+          "profile": "performance",
+          "wanted": "performance",
+          "ac": null,
+          "battery": null,
+          "reason": "server: the rule wants performance on AC or battery"
+        },
+        "network": {
+          "wireless": false
+        },
+        "sessions": null,
+        "storage": {
+          "root_used_pct": 41,
+          "home_free_bytes": 10737418240
+        },
+        "uptime_seconds": 86400,
+        "generated_at": "2026-12-08T23:20:00Z",
+        "unavailable": {
+          "sessions": "sessions are Capy cloud state; this machine keeps no local session record"
+        }
+      },
+      "age_seconds": 0
+    },
+    {
+      "key": "otter-2",
+      "name": "otter-2",
+      "fqdn": "otter-2.tailnet-abc.ts.net",
+      "ip": "100.64.0.2",
+      "self": false,
+      "online": true,
+      "reachable": true,
+      "fetched_at": "2026-12-09T08:29:16Z",
+      "last_seen": "2026-12-09T08:29:16Z",
+      "error": null,
+      "report": {
+        "schema": 1,
+        "role": "server",
+        "hostname": "otter-2",
+        "os": {
+          "pretty": "Otter 0.1.0",
+          "build": "0.1.0-4"
+        },
+        "tailscale": {
+          "state": "running",
+          "reason": null,
+          "node": "otter-2",
+          "ip": "100.64.0.2",
+          "tailnet": "tailnet-abc.ts.net",
+          "dns_name": "otter-2.tailnet-abc.ts.net"
+        },
+        "kit": {
+          "present": true,
+          "image": "otter-holt:local",
+          "version": "0.1.0-5",
+          "services": {
+            "holt": "active"
+          }
+        },
+        "power": {
+          "driver": "power-profiles-daemon",
+          "profile": "performance",
+          "wanted": "performance",
+          "ac": null,
+          "battery": null,
+          "reason": "server: the rule wants performance on AC or battery"
+        },
+        "network": {
+          "wireless": false
+        },
+        "sessions": null,
+        "storage": {
+          "root_used_pct": 12,
+          "home_free_bytes": 21474836480
+        },
+        "uptime_seconds": 3600,
+        "generated_at": "2026-12-08T23:20:01Z",
+        "unavailable": {
+          "sessions": "sessions are Capy cloud state; this machine keeps no local session record"
+        }
+      },
+      "age_seconds": 0
+    },
+    {
+      "key": "otter-client-b",
+      "name": "otter-client-b",
+      "fqdn": "otter-client-b.tailnet-abc.ts.net",
+      "ip": "100.64.0.6",
+      "self": false,
+      "online": false,
+      "reachable": true,
+      "fetched_at": "2026-12-09T08:29:16Z",
+      "last_seen": "2026-12-09T08:29:16Z",
+      "error": null,
+      "report": {
+        "schema": 1,
+        "role": "client",
+        "hostname": "otter-client-b",
+        "os": {
+          "pretty": "Otter 0.1.0",
+          "build": "0.1.0-4"
+        },
+        "tailscale": {
+          "state": "expired",
+          "reason": "key_expired",
+          "node": "otter-client-b",
+          "ip": null,
+          "tailnet": null,
+          "dns_name": null
+        },
+        "kit": {
+          "present": false,
+          "image": null,
+          "version": null,
+          "services": {}
+        },
+        "power": {
+          "driver": "power-profiles-daemon",
+          "profile": "balanced",
+          "wanted": "balanced",
+          "ac": true,
+          "battery": 82,
+          "reason": "on AC: the client rule wants balanced"
+        },
+        "network": {
+          "wireless": true
+        },
+        "sessions": null,
+        "storage": null,
+        "uptime_seconds": null,
+        "generated_at": "2026-12-08T23:20:03Z",
+        "unavailable": {
+          "sessions": "sessions are Capy cloud state",
+          "storage.root_used_pct": "df could not read /",
+          "uptime_seconds": "/proc/uptime is not readable"
+        }
+      },
+      "age_seconds": 0
+    },
+    {
+      "key": "raft-client",
+      "name": "raft-client",
+      "fqdn": "raft-client.tailnet-abc.ts.net",
+      "ip": "100.64.0.5",
+      "self": false,
+      "online": true,
+      "reachable": true,
+      "fetched_at": "2026-12-09T08:29:16Z",
+      "last_seen": "2026-12-09T08:29:16Z",
+      "error": null,
+      "report": {
+        "schema": 1,
+        "role": "client",
+        "hostname": "raft-client",
+        "os": {
+          "pretty": "Otter 0.1.0",
+          "build": "0.1.0-4"
+        },
+        "tailscale": {
+          "state": "needs_login",
+          "reason": "logged_out",
+          "node": "raft-client",
+          "ip": null,
+          "tailnet": null,
+          "dns_name": "raft-client.tailnet-abc.ts.net"
+        },
+        "kit": {
+          "present": false,
+          "image": null,
+          "version": null,
+          "services": {}
+        },
+        "power": null,
+        "network": null,
+        "sessions": null,
+        "storage": {
+          "root_used_pct": 63,
+          "home_free_bytes": 4294967296
+        },
+        "uptime_seconds": 120,
+        "generated_at": "2026-12-08T23:20:02Z",
+        "unavailable": {
+          "sessions": "sessions are Capy cloud state; this machine keeps no local session record",
+          "tailscale": "otter-tailnet is not installed: this machine cannot report its tailnet state"
+        }
+      },
+      "age_seconds": 0
+    }
+  ]
+}
