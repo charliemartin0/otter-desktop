@@ -1,0 +1,26 @@
+# The graphical installer: a window over the same program the console runs.
+#
+# The Rune line is rune-pin.toml, copied verbatim. The patch block lives in the
+# workspace Cargo.toml, because Cargo rejects it in a member. Do not retype
+# either, and do not add a second revision.
+#
+# The window decides nothing: every fact on every screen comes from
+# `otter-installer --describe --json` in the distro repo, and the install is that
+# same program with flags. See README.md.
+
+[package]
+name = "otter-installer-gui"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "Otter graphical installer: a window over the console installer"
+publish = false
+
+[[bin]]
+name = "otter-installer-gui"
+path = "src/main.rs"
+
+[dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "2187e016578420bcee6db41774311ba6d845c461" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

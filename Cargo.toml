@@ -1,6 +1,5 @@
-# Workspace for Otter's Rune applications. The window is apps/panel.
-# Welcome and the installer window join this workspace later; they are not
-# crates in the distro.
+# Workspace for Otter's Rune applications: the panel window and the installer
+# window. Welcome joins later. None of them are crates in the distro.
 #
 # [patch.crates-io] is rune-pin.toml, copied verbatim. Cargo allows that table
 # only in the workspace root. Do not retype it, and do not add a second
@@ -8,7 +7,7 @@
 
 [workspace]
 resolver = "2"
-members = ["apps/panel"]
+members = ["apps/panel", "apps/installer"]
 
 [patch.crates-io]
 winit = { git = "https://github.com/anomalyco/rune", rev = "2187e016578420bcee6db41774311ba6d845c461" }

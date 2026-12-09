@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "firmware": "uefi",
+  "bootloader": "systemd-boot",
+  "live_medium": null,
+  "disks": [
+    {
+      "dev": "/dev/nvme0n1",
+      "size": "953.9G",
+      "model": "3500 Micron 1024GB",
+      "free": "none",
+      "free_bytes": 0,
+      "refusal": "/dev/nvme0n1 has partitions mounted; refusing to touch it",
+      "partitions": [
+        {
+          "dev": "/dev/nvme0n1p1",
+          "size": "2G",
+          "fstype": "vfat",
+          "label": "",
+          "mountpoint": "/boot",
+          "parttype": "c12a7328-f81f-11d2-ba4b-00a0c93ec93b",
+          "is_esp": true,
+          "refusal": "/dev/nvme0n1p1 is mounted at /boot; unmount it first"
+        },
+        {
+          "dev": "/dev/nvme0n1p2",
+          "size": "881.9G",
+          "fstype": "crypto_LUKS",
+          "label": "",
+          "mountpoint": "",
+          "parttype": "4f68bce3-e8cd-4db1-96e7-fbcaf984b709",
+          "is_esp": false,
+          "refusal": "/dev/nvme0n1p2 is a LUKS container: encrypted data of some other system, and this installer never destroys one"
+        },
+        {
+          "dev": "/dev/nvme0n1p3",
+          "size": "2G",
+          "fstype": "vfat",
+          "label": "OTTERISO",
+          "mountpoint": "",
+          "parttype": "0fc63daf-8483-4772-8e79-3d69d8477de4",
+          "is_esp": false,
+          "refusal": "/dev/nvme0n1p3 already has a vfat filesystem on it: the data of another system. Pass --wipe-partition to format it anyway"
+        },
+        {
+          "dev": "/dev/nvme0n1p4",
+          "size": "60G",
+          "fstype": "ext4",
+          "label": "otter-root",
+          "mountpoint": "/",
+          "parttype": "0fc63daf-8483-4772-8e79-3d69d8477de4",
+          "is_esp": false,
+          "refusal": "/dev/nvme0n1p4 is mounted at /; unmount it first"
+        }
+      ]
+    }
+  ],
+  "esp_candidates": [
+    {
+      "dev": "/dev/nvme0n1p1",
+      "size": "2G",
+      "fstype": "vfat",
+      "label": "",
+      "mountpoint": "/boot",
+      "refusal": null,
+      "room_refusal": null
+    }
+  ],
+  "otter_roots": [
+    "/dev/nvme0n1p4"
+  ]
+}
